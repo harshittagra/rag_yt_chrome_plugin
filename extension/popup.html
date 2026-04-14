@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>YouTube RAG Assistant</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h2>🎬 YT Assistant</h2>
+      <p id="status-text" class="status warning">Detecting video...</p>
+      <p id="video-title" class="video-title"></p>
+    </div>
+
+    <div class="chat-container">
+      <div id="chat-history" class="chat-history">
+        <div class="message bot">
+          <p>Hi! Load a video to start asking questions about it. 🚀</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="input-area">
+      <button id="load-btn" class="btn primary">🔄 Load Video</button>
+    </div>
+
+    <div class="input-area mt-xs">
+      <input type="text" id="question-input" placeholder="Ask a question..." disabled>
+      <button id="send-btn" class="btn secondary" disabled>Send</button>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
